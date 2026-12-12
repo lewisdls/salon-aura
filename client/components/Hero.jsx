@@ -15,7 +15,7 @@ const Hero = () => {
   });
 
   return (
-    <section className="relative flex min-h-[70vh] md:min-h-[min(76vh,720px)] w-full flex-col overflow-hidden text-white">
+    <section className="relative flex min-h-[70vh] md:min-h-[min(78vh,720px)] w-full flex-col overflow-hidden text-white">
       {/* Photograph */}
       <Image
         src="/hero-img.jpg"
@@ -42,7 +42,7 @@ const Hero = () => {
       />
 
       {/* Content */}
-      <div className="container-x relative z-10 flex flex-1 flex-col justify-end pb-14 pt-28 md:pb-16">
+      <div className="container-x relative z-10 flex flex-1 flex-col justify-end pb-14 pt-28 md:pb-36">
 
         <motion.h1
           {...rise(0.12)}
